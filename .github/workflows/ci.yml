@@ -1,4 +1,4 @@
-# net8.0, net9.0, and net10.0. Publishes nupkg and snupkg from GitHub Actions.
+# net8.0, net9.0, net10.0, and net11.0. Publishes nupkg and snupkg from GitHub Actions.
 # nuget.org uses NUGET_KEY_NET (NuvyntraLabs.NET.*). GitHub Packages uses GITHUB_TOKEN.
 # Never push NuGet from a local clone.
 name: CI
@@ -33,6 +33,7 @@ jobs:
             8.0.x
             9.0.x
             10.0.x
+            11.0.x
 
       - name: Test
         run: dotnet test NuvyntraLabs.NET.ObjectKit.sln -c Release --nologo

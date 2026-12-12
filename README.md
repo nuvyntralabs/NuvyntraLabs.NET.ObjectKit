@@ -2,7 +2,7 @@
 
 Generate a structural copy and equality for a marked class without reflection.
 
-**Version:** 0.1.1. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
+**Version:** 0.1.2. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
 
 Docs: https://nuvyntralabs.github.io/packages/nuvyntralabs-net-objectkit/
 
@@ -50,6 +50,6 @@ dotnet test NuvyntraLabs.NET.ObjectKit.sln
 
 Prefer first: [Mapperly](https://github.com/riok/mapperly) for object-to-object mapping.
 
-Target frameworks: `net8.0`, `net9.0`, and `net10.0`. The generator ships inside the package. Nullable, trim, and Native AOT compatible.
+Target frameworks: `net8.0`, `net9.0`, `net10.0`, and `net11.0`. The generator ships inside the package. Nullable, trim, and Native AOT compatible.
 
 Author: Niladri Prasad Padhy. License: MIT.
